@@ -40,8 +40,15 @@ function Home() {
             </div>
 
             {/* Cleaned Professional Bio Based on Resume */}
-            <p className="text-base sm:text-lg text-gray-600 text-justify leading-relaxed font-normal">
-              As an MCA student with a consistent academic background, I treat every line of code as an opportunity to build something impactful. I combine my foundation in computer science fundamentals with hands-on experience in MERN stack development and machine learning. From architecting real-time web platforms to exploring AI workflows, I am driven by curiosity and a commitment to quality. I am always eager to take on new technical challenges, collaborate with innovative teams, and contribute meaningfully to the world of software development.
+            <p className="text-base sm:text-lg text-gray-600 text-left leading-relaxed font-normal">
+              Glad you stopped by! I'm an MCA student who loves turning ideas into things people
+              can actually use. I build full-stack web apps with the MERN stack and FastAPI, and I
+              enjoy adding a bit of machine learning on top, from health screening and document chat
+              to detecting city problems in street photos. Every project here is live, so you're
+              welcome to try them out. I'm curious by nature, I care about clean, honest work, and
+              I learn best by building and sharing. I'm currently looking for an internship where
+              I can learn from a great team and contribute to something meaningful. If you'd like
+              to talk about a project, an opportunity, or just tech, I'd love to hear from you.
             </p>
 
             {/* Enhanced Availability & Currently Working Stack Grid */}
@@ -121,7 +128,7 @@ function Home() {
 
                 {/* Resume Button with Gradient Accent */}
                 <a
-                  href="https://drive.google.com/file/d/19647HTXe4S1ZuGzDxvXFTBrNcS5FkgLN/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1Q4iQQiwop1Z3tChfS2kDRLTQZJXn0lhp/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center justify-between bg-gradient-to-r from-indigo-600 via-blue-600 to-violet-600 text-white text-sm font-semibold py-3.5 px-6 rounded-xl shadow-lg shadow-indigo-500/25 hover:shadow-xl hover:shadow-indigo-500/40 hover:scale-[1.02] active:scale-95 transition-all duration-300 w-full sm:w-1/2"
